@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juriu | Festivalul de Teatru pentru Tineret "Doina Migleczi"</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="nav-logos">
+        <img src="images/logo-festival.png" alt="Logo Festival" class="nav-logo">
+        <img src="images/logo-trupa.png" alt="Logo Trupa" class="nav-logo">
+      </div>
+      <button class="nav-menu-toggle" type="button" aria-label="Deschide meniul" aria-expanded="false" aria-controls="primary-navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="primary-navigation" class="site-navigation">
+        <ul class="nav-links">
+          <li><a href="index.html#home">Acasă</a></li>
+          <li><a href="index.html#info">INFO</a></li>
+          <li><a href="despre-geni.html">DESPRE GENI</a></li>
+          <li><a href="meet-the-team.html">Meet the team</a></li>
+          <li><a href="juriu.html" aria-current="page">Juriu</a></li>
+          <li><a href="workshopuri.html">Workshopuri</a></li>
+          <li><a href="regulament.html">Regulament</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="feedback.html">Review</a></li>
+          <li><a href="photobooth.html">Photobooth</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="feedback-page section-padding bg-alt">
+    <div class="container">
+      <h1 class="section-title">Juriu</h1>
+      <p class="feedback-intro">Cunoaște membrii juriului festivalului.</p>
+      <div id="jury-members" class="team-members jury-members" aria-label="Membrii juriului"></div>
+      <p class="enrollment-return"><a href="index.html">Înapoi la pagina principală</a></p>
+    </div>
+  </main>
+
+  <dialog id="jury-dialog" class="team-dialog" aria-labelledby="jury-dialog-title">
+    <div class="team-dialog-content">
+      <button id="jury-dialog-close" type="button" class="team-dialog-close" aria-label="Închide biografia">&times;</button>
+      <h2 id="jury-dialog-title"></h2>
+      <p id="jury-dialog-role" class="team-member-role"></p>
+      <div id="jury-dialog-bio" class="jury-dialog-bio"></div>
+    </div>
+  </dialog>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div class="footer-info">
+        <h3>Festivalul de Teatru</h3>
+        <p>Un proiect organizat de <strong>Trupa Leira</strong>.</p>
+        <p>E-mail: <a href="mailto:ftt.doinamigleczi@gmail.com" class="footer-email">ftt.doinamigleczi@gmail.com</a></p>
+      </div>
+      <div class="footer-socials">
+        <h4>Urmărește-ne pe Instagram</h4>
+        <div class="social-links">
+          <a href="https://www.instagram.com/trupa.leira/" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <i class="fab fa-instagram"></i> @trupa.leira
+          </a>
+          <a href="https://www.instagram.com/ftt.doinamigleczi/" target="_blank" rel="noopener noreferrer" class="social-btn">
+            <i class="fab fa-instagram"></i> @ftt.doinamigleczi
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61594877113387" target="_blank" rel="noopener noreferrer" class="social-btn">
+            Facebook • Festivalul de Teatru
+          </a>
+          <a href="https://www.facebook.com/share/1dTAzSZk7J/" target="_blank" rel="noopener noreferrer" class="social-btn">
+            Facebook • Trupa Leira
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; Festivalul de Teatru • Trupa Leira. Toate drepturile rezervate.</p>
+    </div>
+  </footer>
+  <script src="juriu.js"></script>
+</body>
+</html>
